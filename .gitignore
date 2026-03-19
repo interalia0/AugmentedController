@@ -1,0 +1,16 @@
+# Build artifacts
+build/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.lst
+*.map
+
+# IDE / OS
+.DS_Store
+.vscode/
+
+# Other
+*.log
